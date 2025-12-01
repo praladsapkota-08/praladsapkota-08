@@ -16,15 +16,15 @@ Computer Engineering graduate specializing in AI/ML and deployment. I turn ideas
 
 ## 🚀 Selected Projects
 - **Credit Card Fraud Detection:** XGBoost + SMOTE, 99.95% accuracy  
-  - Demo: [link] • Repo: [link]
+  - Repo: https://github.com/praladsapkota-08/credit_card_fraud_detection
 - **Spam SMS Detection:** Naive Bayes, 97.58% accuracy  
-  - Demo: [link] • Repo: [link]
+  - Repo: https://github.com/praladsapkota-08/spam_detection
 - **Stroke Prediction:** XGBoost, ROC-AUC 0.7891  
-  - Demo: [link] • Repo: [link]
+  - Repo: https://github.com/praladsapkota-08/stroke_prediction
 - **BBC News Classification:** SVM multi-class NLP  
-  - Repo: [link]
+  - Repo: https://github.com/praladsapkota-08/text_classification_bbc_news
 - **YOLO Experiments:** Custom training + inference notebooks  
-  - Repo: [link]
+  - Repo: https://github.com/praladsapkota-08/yolo_experiment
 
 ## 🔬 What I'm building now
 - Video anomaly detection using **YOLO + OpenCV**
