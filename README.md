@@ -25,6 +25,11 @@ Computer Engineering graduate specializing in AI/ML and deployment. I turn ideas
   - Repo: https://github.com/praladsapkota-08/text_classification_bbc_news
 - **YOLO Experiments:** Custom training + inference notebooks  
   - Repo: https://github.com/praladsapkota-08/yolo_experiment
+## 🧪 Other Projects
+- **mall_clustering**: KMeans clustering on customer data
+- **regression**: Salary prediction using linear regression
+- **ticket_system**: Python-based ticketing logic
+- **kitab-hut**: AJAX-powered book search web app
 
 ## 🔬 What I'm building now
 - Video anomaly detection using **YOLO + OpenCV**
